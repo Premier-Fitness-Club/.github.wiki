@@ -1,5 +1,23 @@
 # Cotizacion
 
+features de la app:
+- Login y Registro de usuario.
+- Analizar como unir el usuario de la app con el sistema premier.
+- Lista de servicios con precios. ( integracion sistema premier )
+- Lista de sucursales ( integracion sistema premier )
+- Lista de publicidad.
+- Generar QR con el banco ganadero ( integracion con gananet ).
+- Realizar registro de una venta ( integracion sistema premier ).
+- Notificaciones dinamicas.
+
+
+
+Tiempos
+Integracion con el banco ganadero ( 1 - 3 meses )
+
+
+
+
 Dividiremos la cotización en diferentes módulos, algunos indispensables otros no.
 
 
