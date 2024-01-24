@@ -77,7 +77,8 @@ Las aplicaciones suelen solicitar permiso para enviar notificaciones push. Esto 
 
 ## Tiempo y precios
 
-La aplicacíon tiene un costo de `$us 10000` divididos en 5 etapas, un pago por etapa.
+La aplicacíon tiene un costo de `$us 10.000` divididos en 5 etapas, un pago por etapa.
+
 La pasarela tiene un costo de 1% por cada venta exitosa.
 
 ### Primer pago
@@ -86,7 +87,7 @@ La pasarela tiene un costo de 1% por cada venta exitosa.
 - Se realiza la integración con el sistema Premier (Con el Robot Servisofts).
 - Se inicia la gestión con el banco Ganadero.
 
-`$us. 2000`
+`$us. 2.000`
 
 ### Segundo pago
 
@@ -95,7 +96,7 @@ La pasarela tiene un costo de 1% por cada venta exitosa.
 - Creación de plataforma de rutinas con videos.
 
 
-`$us. 2000`
+`$us. 2.000`
 
 ### Tercer pago
 
@@ -104,20 +105,20 @@ La pasarela tiene un costo de 1% por cada venta exitosa.
 - Se realiza el calendario de asistencias consumiendo la api del sistema Premier.
 
 
-`$us. 2000`
+`$us. 2.000`
 
 ### Cuarto pago
 
 - Inicio del testing, en esta etapa tanto Servisofts como Premier deberán realizar diferentes pruebas hasta que la aplicación functione correctamente.
 
-`$us. 2000`
+`$us. 2.000`
 
 
 ### Quinto pago
 
 - Finalización del proyecto e inicio de la garantia.
 
-`$us. 2000`
+`$us. 2.000`
 
 
 ## Descripción detallada de cada módulo:
