@@ -57,8 +57,8 @@ Se refiere a una sección donde se muestran todas las ubicaciones físicas o pun
 Inventario o catálogo de espacios o formatos publicitarios disponibles para que los anunciantes los utilicen. Esta lista es crucial para las empresas o individuos que buscan promocionar sus productos o servicios a través de la plataforma. 
 
 ### Realizar registro de una compra ( integracion sistema premier ).
+![Screenshot from 2024-01-23 22-33-05](https://github.com/Premier-Fitness-Club/.github/assets/7370358/90eda62c-cc16-4dc3-9f2f-592286e8e43a)
 
-![Screenshot from 2024-01-23 22-31-35](https://github.com/Premier-Fitness-Club/.github/assets/7370358/63a3abb5-342b-49ef-baa7-93c0d4153134)
 
 ### Generar QR con el banco ganadero ( integracion con gananet ).
 Genera un código QR que esté vinculado a una cuenta bancaria, el proceso implica el uso de una integración con el banco. 
