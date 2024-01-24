@@ -44,10 +44,10 @@ Se obtiene toda la información necesaria de la manera más simple para el usuar
 ![ezgif-2-94afb98963](https://github.com/Premier-Fitness-Club/.github/assets/35882906/eacfe157-55e7-4c1a-a86e-a09310e75e87)
 ![ezgif-2-05531bab54](https://github.com/Premier-Fitness-Club/.github/assets/35882906/19d854b3-9b7c-4277-a467-640da4e028b0)
 
-### Lista de servicios con precios. ( integracion sistema premier )
+### Lista de servicios con precios. ( integración sistema premier )
 Se refiere a una sección o funcionalidad donde se detallan los diferentes niveles de suscripción o paquetes de servicios que ofrece la aplicación, junto con sus respectivos precios. Esta lista es crucial para que los usuarios comprendan qué pueden obtener a cambio de su pago y para ayudarles a elegir el plan que mejor se adapte a sus necesidades. 
 
-### Lista de sucursales ( integracion sistema premier )
+### Lista de sucursales ( integración sistema premier )
 Se refiere a una sección donde se muestran todas las ubicaciones físicas o puntos de contacto de una empresa o servicio. Esta lista es especialmente importante para negocios que tienen presencia en múltiples lugares.
 
 ![Screenshot from 2024-01-23 22-29-57](https://github.com/Premier-Fitness-Club/.github/assets/7370358/79b456dc-e938-42f0-95ba-3184d3b76bd9)
@@ -56,15 +56,15 @@ Se refiere a una sección donde se muestran todas las ubicaciones físicas o pun
 ### Lista de publicidad.
 Inventario o catálogo de espacios o formatos publicitarios disponibles para que los anunciantes los utilicen. Esta lista es crucial para las empresas o individuos que buscan promocionar sus productos o servicios a través de la plataforma. 
 
-### Realizar registro de una compra ( integracion sistema premier ).
+### Realizar registro de una compra ( integración sistema premier ).
 
 ![Screenshot from 2024-01-23 22-37-22](https://github.com/Premier-Fitness-Club/.github/assets/7370358/da2e7586-21d8-4689-99e2-a00490135e17)
 
 
 
-### Generar QR con el banco ganadero ( integracion con gananet ).
+### Generar QR con el banco ganadero ( integración con gananet ).
 Genera un código QR que esté vinculado a una cuenta bancaria, el proceso implica el uso de una integración con el banco. 
-Recuerde, el dinero pagado en este QR irá directamente a la cuenta del Gymnacio Premier y Registrará automarticamente una venta, para habilitar al cliente.
+Recuerde, el dinero pagado en este QR irá directamente a la cuenta del Gimnasio Premier y Registrará automáticamente una venta, para habilitar al cliente.
 
 
 ![Screenshot from 2024-01-23 22-35-44](https://github.com/Premier-Fitness-Club/.github/assets/7370358/30f2d211-d7b6-4ba8-b2b5-5aae45a66a92)
@@ -72,14 +72,14 @@ Recuerde, el dinero pagado en este QR irá directamente a la cuenta del Gymnacio
 ![Screenshot from 2024-01-23 22-49-37](https://github.com/Premier-Fitness-Club/.github/assets/7370358/ba2f7022-3ec0-4235-8f15-cdf7133a6ba9)
 
 
-### Notificaciones dinamicas.
-Las aplicaciones suelen solicitar permiso para enviar notificaciones push. Esto permite a la aplicación alertar a los usuarios sobre nuevas características, mensajes, actualizaciones o cualquier otra información relevante incluso cuando no están activamente usando la app. Incluyendo la opcion de paramétrizar tipos de notificaciones a un sector específico de clientes.
+### Notificaciones dinámicas.
+Las aplicaciones suelen solicitar permiso para enviar notificaciones push. Esto permite a la aplicación alertar a los usuarios sobre nuevas características, mensajes, actualizaciones o cualquier otra información relevante incluso cuando no están activamente usando la app. Incluyendo la opción de paramétrizar tipos de notificaciones a un sector específico de clientes.
 
 
 
 ## Tiempo y precios
 
-La aplicacíon tiene un costo de `$us 10.000` divididos en 5 etapas, un pago por etapa.
+La aplicación tiene un costo de `$us 10.000` divididos en 5 etapas, un pago por etapa.
 
 La pasarela tiene un costo de 1% por cada venta exitosa.
 
@@ -102,7 +102,7 @@ La pasarela tiene un costo de 1% por cada venta exitosa.
 
 ### Tercer pago
 
-- Se finaliza la integracion con el qr.
+- Se finaliza la integración con el qr.
 - Se consume la API para registrar la compra de paquetes en el sistema Premier.
 - Se realiza el calendario de asistencias consumiendo la api del sistema Premier.
 
@@ -111,14 +111,14 @@ La pasarela tiene un costo de 1% por cada venta exitosa.
 
 ### Cuarto pago
 
-- Inicio del testing, en esta etapa tanto Servisofts como Premier deberán realizar diferentes pruebas hasta que la aplicación functione correctamente.
+- Inicio del testing, en esta etapa tanto Servisofts como Premier deberán realizar diferentes pruebas hasta que la aplicación funcione correctamente.
 
 `$us. 2.000`
 
 
 ### Quinto pago
 
-- Finalización del proyecto e inicio de la garantia.
+- Finalización del proyecto e inicio de la garantía.
 
 `$us. 2.000`
 
