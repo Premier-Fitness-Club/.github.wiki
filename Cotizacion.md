@@ -24,7 +24,8 @@
 
 ## Características de la aplicación.
 
-- Ingreso a la app:
+### Ingreso a la app:
+Al abrir la aplicación, los usuarios son recibidos por una pantalla de inicio (splash screen) que generalmente muestra el logo o el nombre de la app. Esta pantalla sirve como una introducción visual mientras se cargan los recursos necesarios para la aplicación. El splash screen suele ser minimalista y está diseñado para mantener la atención del usuario durante el breve tiempo de carga.
 
 ![ezgif-2-9747031a8d](https://github.com/Premier-Fitness-Club/.github/assets/35882906/644f8649-288a-4a51-a702-676860121829)
 
