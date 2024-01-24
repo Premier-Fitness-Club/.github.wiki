@@ -2,7 +2,7 @@
 
 ![image](https://github.com/Premier-Fitness-Club/.github/assets/7370358/ce8107cf-3193-49df-a71a-6a645714d001)
 
-
+Antes de iniciar la cotización el equipo de Servisofts realizó un breve investigación para la integracion con el Sistema Premier. Puedes verla [Aquí](Investigacion)
 
 ## Módulos
 
