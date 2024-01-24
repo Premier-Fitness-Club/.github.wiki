@@ -156,3 +156,6 @@ La pasarela tiene un costo de 1% por cada venta exitosa.
    - Esencial para proporcionar una experiencia de entrenamiento personalizada y efectiva.
 
 Cada uno de estos módulos juega un papel importante en el funcionamiento integral de una aplicación de gimnasio, asegurando que tanto los administradores como los usuarios tengan una experiencia completa y eficiente. Los módulos marcados como requeridos son cruciales para las operaciones básicas y el funcionamiento de la aplicación.
+
+
+![QR_20240123_232319](https://github.com/Premier-Fitness-Club/.github/assets/35882906/96aec68a-dd61-4b38-a5ab-daf2e866a09d)
