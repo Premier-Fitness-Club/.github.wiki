@@ -50,6 +50,8 @@ Se refiere a una sección o funcionalidad donde se detallan los diferentes nivel
 ### Lista de sucursales ( integracion sistema premier )
 Se refiere a una sección donde se muestran todas las ubicaciones físicas o puntos de contacto de una empresa o servicio. Esta lista es especialmente importante para negocios que tienen presencia en múltiples lugares.
 
+![Screenshot from 2024-01-23 22-29-57](https://github.com/Premier-Fitness-Club/.github/assets/7370358/79b456dc-e938-42f0-95ba-3184d3b76bd9)
+
 
 ### Lista de publicidad.
 Inventario o catálogo de espacios o formatos publicitarios disponibles para que los anunciantes los utilicen. Esta lista es crucial para las empresas o individuos que buscan promocionar sus productos o servicios a través de la plataforma. 
