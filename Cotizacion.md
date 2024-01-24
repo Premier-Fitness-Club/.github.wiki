@@ -21,6 +21,7 @@
 ## Características de la aplicación.
 
 - Ingreso a la app
+
 ![Screenshot from 2024-01-23 21-45-49](https://github.com/Premier-Fitness-Club/.github/assets/7370358/ab5dd83c-e7f5-4521-94d3-58e964dbe1e1)
 
 - Registro
