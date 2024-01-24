@@ -29,7 +29,14 @@ Al abrir la aplicación, los usuarios son recibidos por una pantalla de inicio (
 
 ![ezgif-2-9747031a8d](https://github.com/Premier-Fitness-Club/.github/assets/35882906/644f8649-288a-4a51-a702-676860121829)
 
-- Registro
+- Pantalla Principal:
+Es la primer pantalla de la aplicación luego de la carga. Esta pantalla cambiará su forma según el estado y los roles de cada usuario.
+
+- Loguin: 
+Los usuarios suelen ser dirigidos a una pantalla de inicio de sesión o registro. Aquí, pueden ingresar utilizando su correo electrónico, número de teléfono o mediante integraciones con redes sociales como Facebook, Google, etc. Para los usuarios que ya tienen una cuenta, la opción de iniciar sesión estará disponible, mientras que los nuevos usuarios pueden registrarse.
+
+- Registro:
+Se obtiene toda la información necesaria de la manera más simple para el usuario.
 
 ![ezgif-2-94afb98963](https://github.com/Premier-Fitness-Club/.github/assets/35882906/eacfe157-55e7-4c1a-a86e-a09310e75e87)
 ![ezgif-2-05531bab54](https://github.com/Premier-Fitness-Club/.github/assets/35882906/19d854b3-9b7c-4277-a467-640da4e028b0)
