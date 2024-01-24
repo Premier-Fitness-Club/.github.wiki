@@ -58,7 +58,8 @@ Inventario o catálogo de espacios o formatos publicitarios disponibles para que
 
 ### Realizar registro de una compra ( integracion sistema premier ).
 
-![Screenshot from 2024-01-23 22-33-05](https://github.com/Premier-Fitness-Club/.github/assets/7370358/90eda62c-cc16-4dc3-9f2f-592286e8e43a)
+![Screenshot from 2024-01-23 22-37-22](https://github.com/Premier-Fitness-Club/.github/assets/7370358/da2e7586-21d8-4689-99e2-a00490135e17)
+
 
 
 ### Generar QR con el banco ganadero ( integracion con gananet ).
