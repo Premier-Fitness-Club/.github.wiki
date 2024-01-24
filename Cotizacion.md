@@ -77,14 +77,47 @@ Las aplicaciones suelen solicitar permiso para enviar notificaciones push. Esto 
 
 ## Tiempo y precios
 
+La aplicacíon tiene un costo de `$us 10000` divididos en 5 etapas, un pago por etapa.
+La pasarela tiene un costo de 1% por cada venta exitosa.
 
-| Tiempo |Nombre | Descripcion | Precio |
-|-------|-------------|--------|--------|
-|2 Semenas |Diseño App movil | Diseño App movil Figma.  | $ 4000 |
-|2 Meses y dos semanas|Desarrollo App movil | Desarrollo App movil con react-native codigo incluido.  | $ 4000 |
-|1 Semana |Robot Servisofts | Robot integrador encargado de generar la API  | $ 4000 |
-|1 Mes |Integracion pasarela Gananet | Configuracion de la pasarela con la cuenta GanaNet  | $ 4000 |
+### Primer pago
 
+- Se inicia el diseño de la app.
+- Se realiza la integración con el sistema Premier (Con el Robot Servisofts).
+- Se inicia la gestión con el banco Ganadero.
+
+`$us. 2000`
+
+### Segundo pago
+
+- Desarrollo del Inicio de la app y registro de usuario.
+- Se realiza el CI/CD para subir a las tiendas.
+- Creación de plataforma de rutinas con videos.
+
+
+`$us. 2000`
+
+### Tercer pago
+
+- Se finaliza la integracion con el qr.
+- Se consume la API para registrar la compra de paquetes en el sistema Premier.
+- Se realiza el calendario de asistencias consumiendo la api del sistema Premier.
+
+
+`$us. 2000`
+
+### Cuarto pago
+
+- Inicio del testing, en esta etapa tanto Servisofts como Premier deberán realizar diferentes pruebas hasta que la aplicación functione correctamente.
+
+`$us. 2000`
+
+
+### Quinto pago
+
+- Finalización del proyecto e inicio de la garantia.
+
+`$us. 2000`
 
 
 ## Descripción detallada de cada módulo:
