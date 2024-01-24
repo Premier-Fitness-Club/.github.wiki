@@ -4,6 +4,8 @@
 
 Antes de iniciar la cotización el equipo de Servisofts realizó un breve investigación para la integracion con el Sistema Premier. Puedes verla [Aquí](Investigacion)
 
+Tambien le recordamos que todas las imágenes y el diseño que ve en esta presentación serán modificados y mejorados en el desarrollo de la app.
+
 ## Módulos
 
 - Diseño de ventanas. `*`
