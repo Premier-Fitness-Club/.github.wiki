@@ -75,21 +75,15 @@ Las aplicaciones suelen solicitar permiso para enviar notificaciones push. Esto 
 
 
 
-## Tiempos
-Integracion con el banco ganadero ( 1 - 3 meses )
+## Tiempo y precios
 
 
-
-
-Dividiremos la cotización en diferentes módulos, algunos indispensables otros no.
-
-
-| Obligatorio |Nombre | Descripcion | Precio |
+| Tiempo |Nombre | Descripcion | Precio |
 |-------|-------------|--------|--------|
-||Diseño App movil | Diseño App movil Figma.  | $ 4000 |
-||Desarrollo App movil | Desarrollo App movil con react-native codigo incluido.  | $ 4000 |
-||Robot Servisofts | Robot integrador encargado de generar la API  | $ 4000 |
-||Integracion pasarela Gananet | Configuracion de la pasarela con la cuenta GanaNet  | $ 4000 |
+|2 Semenas |Diseño App movil | Diseño App movil Figma.  | $ 4000 |
+|2 Meses y dos semanas|Desarrollo App movil | Desarrollo App movil con react-native codigo incluido.  | $ 4000 |
+|1 Semana |Robot Servisofts | Robot integrador encargado de generar la API  | $ 4000 |
+|1 Mes |Integracion pasarela Gananet | Configuracion de la pasarela con la cuenta GanaNet  | $ 4000 |
 
 
 
