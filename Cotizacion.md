@@ -67,6 +67,8 @@ Genera un código QR que esté vinculado a una cuenta bancaria, el proceso impli
 
 ![Screenshot from 2024-01-23 22-35-44](https://github.com/Premier-Fitness-Club/.github/assets/7370358/30f2d211-d7b6-4ba8-b2b5-5aae45a66a92)
 
+![Screenshot from 2024-01-23 22-49-37](https://github.com/Premier-Fitness-Club/.github/assets/7370358/ba2f7022-3ec0-4235-8f15-cdf7133a6ba9)
+
 
 ### Notificaciones dinamicas.
 Las aplicaciones suelen solicitar permiso para enviar notificaciones push. Esto permite a la aplicación alertar a los usuarios sobre nuevas características, mensajes, actualizaciones o cualquier otra información relevante incluso cuando no están activamente usando la app. Incluyendo la opcion de paramétrizar tipos de notificaciones a un sector específico de clientes.
