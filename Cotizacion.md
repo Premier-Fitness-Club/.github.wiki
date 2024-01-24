@@ -1,6 +1,26 @@
-# Cotizacion
+# Cotización
 
-features de la app:
+## Módulos
+
+
+- Usuarios. `*` 
+- Sucursales. `*`
+- Servicios y paquetes. `*`
+- PagoQR GanaNet. `*`
+- Asistencias.
+- Historial de desarrollo físico.
+- Rutinas.
+
+
+( Los módulos con `*` son requeridos para el funcionamiento de la app )
+
+
+
+
+
+## Características de la aplicación.
+
+
 - Login y Registro de usuario.
 - Analizar como unir el usuario de la app con el sistema premier.
 - Lista de servicios con precios. ( integracion sistema premier )
