@@ -20,6 +20,15 @@
 
 ## Características de la aplicación.
 
+- Ingreso a la app
+![Screenshot from 2024-01-23 21-45-49](https://github.com/Premier-Fitness-Club/.github/assets/7370358/ab5dd83c-e7f5-4521-94d3-58e964dbe1e1)
+
+- Registro
+
+![Screenshot from 2024-01-23 21-42-39](https://github.com/Premier-Fitness-Club/.github/assets/7370358/59a9e9a9-d4d3-49fb-b610-581a7d6e7e4b)
+![Screenshot from 2024-01-23 21-43-33](https://github.com/Premier-Fitness-Club/.github/assets/7370358/f5bac311-20c1-4397-abad-8914b73ab9e5)
+
+
 
 - Login y Registro de usuario.
 - Analizar como unir el usuario de la app con el sistema premier.
