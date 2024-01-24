@@ -64,6 +64,8 @@ Inventario o catálogo de espacios o formatos publicitarios disponibles para que
 
 ### Generar QR con el banco ganadero ( integracion con gananet ).
 Genera un código QR que esté vinculado a una cuenta bancaria, el proceso implica el uso de una integración con el banco. 
+Recuerde, el dinero pagado en este QR irá directamente a la cuenta del Gymnacio Premier y Registrará automarticamente una venta, para habilitar al cliente.
+
 
 ![Screenshot from 2024-01-23 22-35-44](https://github.com/Premier-Fitness-Club/.github/assets/7370358/30f2d211-d7b6-4ba8-b2b5-5aae45a66a92)
 
