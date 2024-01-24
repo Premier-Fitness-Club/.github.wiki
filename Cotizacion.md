@@ -24,18 +24,18 @@
 
 ## Características de la aplicación.
 
-### Ingreso a la app:
+### Ingreso a la app.
 Al abrir la aplicación, los usuarios son recibidos por una pantalla de inicio (splash screen) que generalmente muestra el logo o el nombre de la app. Esta pantalla sirve como una introducción visual mientras se cargan los recursos necesarios para la aplicación. El splash screen suele ser minimalista y está diseñado para mantener la atención del usuario durante el breve tiempo de carga.
 
 ![ezgif-2-9747031a8d](https://github.com/Premier-Fitness-Club/.github/assets/35882906/644f8649-288a-4a51-a702-676860121829)
 
-### Pantalla Principal:
+### Pantalla Principal.
 Es la primer pantalla de la aplicación luego de la carga. Esta pantalla cambiará su forma según el estado y los roles de cada usuario.
 
-### Loguin: 
+### Inicio de sesión.
 Los usuarios suelen ser dirigidos a una pantalla de inicio de sesión o registro. Aquí, pueden ingresar utilizando su correo electrónico, número de teléfono o mediante integraciones con redes sociales como Facebook, Google, etc. Para los usuarios que ya tienen una cuenta, la opción de iniciar sesión estará disponible, mientras que los nuevos usuarios pueden registrarse.
 
-### Registro:
+### Registro.
 Se obtiene toda la información necesaria de la manera más simple para el usuario.
 
 ![ezgif-2-94afb98963](https://github.com/Premier-Fitness-Club/.github/assets/35882906/eacfe157-55e7-4c1a-a86e-a09310e75e87)
@@ -45,13 +45,20 @@ Se obtiene toda la información necesaria de la manera más simple para el usuar
 Se refiere a una sección o funcionalidad donde se detallan los diferentes niveles de suscripción o paquetes de servicios que ofrece la aplicación, junto con sus respectivos precios. Esta lista es crucial para que los usuarios comprendan qué pueden obtener a cambio de su pago y para ayudarles a elegir el plan que mejor se adapte a sus necesidades. 
 
 ### Lista de sucursales ( integracion sistema premier )
-
+Se refiere a una sección donde se muestran todas las ubicaciones físicas o puntos de contacto de una empresa o servicio. Esta lista es especialmente importante para negocios que tienen presencia en múltiples lugares.
 
 
 ### Lista de publicidad.
+Inventario o catálogo de espacios o formatos publicitarios disponibles para que los anunciantes los utilicen. Esta lista es crucial para las empresas o individuos que buscan promocionar sus productos o servicios a través de la plataforma. 
+
 ### Generar QR con el banco ganadero ( integracion con gananet ).
+Genera un código QR que esté vinculado a una cuenta bancaria, el proceso implica el uso de una integración con el banco. 
+
 ### Realizar registro de una venta ( integracion sistema premier ).
+
+
 ### Notificaciones dinamicas.
+Las aplicaciones suelen solicitar permiso para enviar notificaciones push. Esto permite a la aplicación alertar a los usuarios sobre nuevas características, mensajes, actualizaciones o cualquier otra información relevante incluso cuando no están activamente usando la app. Incluyendo la opcion de paramétrizar tipos de notificaciones a un sector específico de clientes.
 
 
 
