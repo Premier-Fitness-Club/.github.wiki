@@ -42,7 +42,7 @@ Se obtiene toda la información necesaria de la manera más simple para el usuar
 ![ezgif-2-05531bab54](https://github.com/Premier-Fitness-Club/.github/assets/35882906/19d854b3-9b7c-4277-a467-640da4e028b0)
 
 ### Lista de servicios con precios. ( integracion sistema premier )
-
+Se refiere a una sección o funcionalidad donde se detallan los diferentes niveles de suscripción o paquetes de servicios que ofrece la aplicación, junto con sus respectivos precios. Esta lista es crucial para que los usuarios comprendan qué pueden obtener a cambio de su pago y para ayudarles a elegir el plan que mejor se adapte a sus necesidades. 
 
 ### Lista de sucursales ( integracion sistema premier )
 
