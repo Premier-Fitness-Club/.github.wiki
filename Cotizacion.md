@@ -27,6 +27,7 @@
 - Registro
 
 ![ezgif-2-94afb98963](https://github.com/Premier-Fitness-Club/.github/assets/35882906/eacfe157-55e7-4c1a-a86e-a09310e75e87)
+![ezgif-2-05531bab54](https://github.com/Premier-Fitness-Club/.github/assets/35882906/19d854b3-9b7c-4277-a467-640da4e028b0)
 
 - Lista de servicios con precios. ( integracion sistema premier )
 
