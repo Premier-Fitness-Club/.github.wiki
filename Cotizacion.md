@@ -85,7 +85,7 @@ Cada etapa demora aproximadamente 1 mes.
 
 La pasarela tiene un costo de 1% por cada venta exitosa.
 
-### Primer pago
+### Primer etapa
 
 - Se inicia el diseño de la app.
 - Todo el código generado para el funcionamiento de esta app podrá encontrarlo en este mismo repositorio.
@@ -94,7 +94,7 @@ La pasarela tiene un costo de 1% por cada venta exitosa.
 
 `$us. 2.000`
 
-### Segundo pago
+### Segunda etapa
 
 - Desarrollo del Inicio de la app y registro de usuario.
 - Se realiza el CI/CD para subir a las tiendas.
@@ -103,7 +103,7 @@ La pasarela tiene un costo de 1% por cada venta exitosa.
 
 `$us. 2.000`
 
-### Tercer pago
+### Tercer etapa
 
 - Se finaliza la integración con el qr.
 - Se consume la API para registrar la compra de paquetes en el sistema Premier.
@@ -112,14 +112,14 @@ La pasarela tiene un costo de 1% por cada venta exitosa.
 
 `$us. 2.000`
 
-### Cuarto pago
+### Cuarta etapa
 
 - Inicio del testing, en esta etapa tanto Servisofts como Premier deberán realizar diferentes pruebas hasta que la aplicación funcione correctamente.
 
 `$us. 2.000`
 
 
-### Quinto pago
+### Quinta etapa
 
 - Finalización del proyecto e inicio de la garantía de 3 meses.
 - Se enviá la app a los servidores de Premier.
