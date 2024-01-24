@@ -86,7 +86,7 @@ La pasarela tiene un costo de 1% por cada venta exitosa.
 ### Primer pago
 
 - Se inicia el diseño de la app.
-- Se realiza la integración con el sistema Premier (Con el Robot Servisofts).
+- Se realiza la integración con el sistema Premier (Robot Servisofts).
 - Se inicia la gestión con el banco Ganadero.
 
 `$us. 2.000`
