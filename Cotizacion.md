@@ -81,6 +81,8 @@ Las aplicaciones suelen solicitar permiso para enviar notificaciones push. Esto 
 
 La aplicación tiene un costo de `$us 10.000` divididos en 5 etapas, un pago por etapa.
 
+Cada etapa demora aproximadamente 1 mes.
+
 La pasarela tiene un costo de 1% por cada venta exitosa.
 
 ### Primer pago
