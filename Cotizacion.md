@@ -32,7 +32,7 @@ Al abrir la aplicación, los usuarios son recibidos por una pantalla de inicio (
 ### Pantalla Principal.
 Es la primer pantalla de la aplicación luego de la carga. Esta pantalla cambiará su forma según el estado y los roles de cada usuario.
 
-![Screenshot from 2024-01-23 22-28-14](https://github.com/Premier-Fitness-Club/.github/assets/7370358/d4050ee3-f3d2-40ec-8a7e-f97a696443f2)
+![Screenshot from 2024-01-23 22-29-08](https://github.com/Premier-Fitness-Club/.github/assets/7370358/06eed429-240c-45ac-b8d4-712608acbbc7)
 
 
 ### Inicio de sesión.
