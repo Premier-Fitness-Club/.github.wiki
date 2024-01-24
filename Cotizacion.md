@@ -11,6 +11,8 @@
 - Historial de desarrollo físico.
 - Rutinas.
 
+![ezgif-2-9747031a8d](https://github.com/Premier-Fitness-Club/.github/assets/35882906/644f8649-288a-4a51-a702-676860121829)
+
 
 ( Los módulos con `*` son requeridos para el funcionamiento de la app )
 
