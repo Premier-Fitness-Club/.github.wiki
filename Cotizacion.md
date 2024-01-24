@@ -20,7 +20,7 @@
 
 ## Características de la aplicación.
 
-- Ingreso a la app
+- Ingreso a la app:
 
 ![ezgif-2-9747031a8d](https://github.com/Premier-Fitness-Club/.github/assets/35882906/644f8649-288a-4a51-a702-676860121829)
 
