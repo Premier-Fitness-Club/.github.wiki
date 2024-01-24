@@ -29,12 +29,13 @@
 ![Screenshot from 2024-01-23 21-42-39](https://github.com/Premier-Fitness-Club/.github/assets/7370358/59a9e9a9-d4d3-49fb-b610-581a7d6e7e4b)
 ![Screenshot from 2024-01-23 21-43-33](https://github.com/Premier-Fitness-Club/.github/assets/7370358/f5bac311-20c1-4397-abad-8914b73ab9e5)
 
-
-
-- Login y Registro de usuario.
-- Analizar como unir el usuario de la app con el sistema premier.
 - Lista de servicios con precios. ( integracion sistema premier )
+
+
 - Lista de sucursales ( integracion sistema premier )
+
+
+
 - Lista de publicidad.
 - Generar QR con el banco ganadero ( integracion con gananet ).
 - Realizar registro de una venta ( integracion sistema premier ).
