@@ -123,7 +123,7 @@ La pasarela tiene un costo de 1% por cada venta exitosa.
 
 - Finalización del proyecto e inicio de la garantía de 3 meses.
 - Se enviá la app a los servidores de Premier.
-
+- La garantía la brindamos para ayudar al Gimnacio a arrancar con la app, ya que siempre es necesario adecuaciones Post pase a producción.
 `$us. 2.000`
 
 
