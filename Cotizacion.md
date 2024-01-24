@@ -32,6 +32,9 @@ Al abrir la aplicación, los usuarios son recibidos por una pantalla de inicio (
 ### Pantalla Principal.
 Es la primer pantalla de la aplicación luego de la carga. Esta pantalla cambiará su forma según el estado y los roles de cada usuario.
 
+![Screenshot from 2024-01-23 22-28-14](https://github.com/Premier-Fitness-Club/.github/assets/7370358/d4050ee3-f3d2-40ec-8a7e-f97a696443f2)
+
+
 ### Inicio de sesión.
 Los usuarios suelen ser dirigidos a una pantalla de inicio de sesión o registro. Aquí, pueden ingresar utilizando su correo electrónico, número de teléfono o mediante integraciones con redes sociales como Facebook, Google, etc. Para los usuarios que ya tienen una cuenta, la opción de iniciar sesión estará disponible, mientras que los nuevos usuarios pueden registrarse.
 
