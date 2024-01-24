@@ -43,7 +43,7 @@
 
 
 
-Tiempos
+## Tiempos
 Integracion con el banco ganadero ( 1 - 3 meses )
 
 
@@ -61,7 +61,7 @@ Dividiremos la cotización en diferentes módulos, algunos indispensables otros 
 
 
 
-### Aquí va una descripción detallada de cada módulo:
+## Descripción detallada de cada módulo:
 
 1. **Diseño de Ventanas** *(Requerido)*:
    - Este módulo se enfoca en la interfaz de usuario de la aplicación. Incluye el diseño y la disposición de las ventanas, menús, y elementos interactivos para asegurar una experiencia de usuario intuitiva y atractiva. 
