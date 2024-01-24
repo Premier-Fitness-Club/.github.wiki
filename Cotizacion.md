@@ -2,7 +2,7 @@
 
 ## Módulos
 
-- Diseño de ventanas.
+- Diseño de ventanas. `*`
 - Usuarios. `*` 
 - Sucursales. `*`
 - Servicios y paquetes. `*`
